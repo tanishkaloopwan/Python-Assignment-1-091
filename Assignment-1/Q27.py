@@ -1,0 +1,6 @@
+a = int("12")
+b = float("3.5")
+c = str(100)
+print(a, type(a))
+print(b, type(b))
+print(c, type(c))
